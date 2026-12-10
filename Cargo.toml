@@ -72,3 +72,25 @@ debug = true
 # iced_core = { git = "https://github.com/pop-os/libcosmic//", branch = "theme-v2" }
 # iced_wgpu = { git = "https://github.com/pop-os/libcosmic//", branch = "theme-v2" }
 # iced_renderer = { git = "https://github.com/pop-os/libcosmic//", branch = "theme-v2" }
+
+# Use the libcosmic fork that has the iced tree diff fix
+[patch."https://github.com/pop-os/libcosmic"]
+libcosmic = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+cosmic-config = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+cosmic-config-derive = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+cosmic-launch = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+cosmic-theme = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_accessibility = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_core = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_debug = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_futures = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_graphics = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_program = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_renderer = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_runtime = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_tiny_skia = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_wgpu = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_widget = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+iced_winit = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
+build_helpers = { git = "https://github.com/freudenthal/libcosmic", branch = "local-fixes-be7937d" }
